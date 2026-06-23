@@ -1,0 +1,19 @@
+# Codex workspace files
+.codex/
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Temp files  
+*.tmp
+*.pyc
+fix.py
+fix_threelights.py
+
+# Node (if added later)
+node_modules/
